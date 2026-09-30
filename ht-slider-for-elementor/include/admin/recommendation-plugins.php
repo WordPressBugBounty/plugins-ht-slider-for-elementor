@@ -39,19 +39,19 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
                 array(
                     'slug'      => 'woolentor-addons',
                     'location'  => 'woolentor_addons_elementor.php',
-                    'name'      => esc_html__( 'ShopLentor – WooCommerce Builder for Elementor & Gutenberg +10 Modules – All in One Solution (formerly WooLentor)', 'ht-slider' )
+                    'name'      => esc_html__( 'ShopLentor – All-in-One WooCommerce Growth & Store Enhancement Plugin', 'ht-slider' )
                 ),
             ) : array(),
             array(
                 array(
                     'slug'      => 'ht-mega-for-elementor',
                     'location'  => 'htmega_addons_elementor.php',
-                    'name'      => esc_html__( 'HT Mega – Absolute Addons for Elementor Page Builder', 'ht-slider' )
+                    'name'      => esc_html__( 'HT Mega Addons for Elementor – Elementor Widgets & Template Builder', 'ht-slider' )
                 ),
                 array(
                     'slug'      => 'kelune-crm',
                     'location'  => 'kelune-crm.php',
-                    'name'      => esc_html__( 'Kelune CRM', 'ht-slider' )
+                    'name'      => esc_html__( 'Kelune CRM – Contact Management, Email Marketing, Newsletter & Marketing Automation', 'ht-slider' )
                 ),
                 array(
                     'slug'      => 'support-genix-lite',
@@ -61,12 +61,12 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
                 array(
                     'slug'      => 'hashbar-wp-notification-bar',
                     'location'  => 'init.php',
-                    'name'      => esc_html__( 'Notification Bar for WordPress', 'ht-slider' )
+                    'name'      => esc_html__( 'HashBar – Announcement, Notification Bar & Popup Campaign', 'ht-slider' )
                 ),
                 array(
                     'slug'      => 'wp-plugin-manager',
                     'location'  => 'plugin-main.php',
-                    'name'      => esc_html__( 'WP Plugin Manager', 'ht-slider' )
+                    'name'      => esc_html__( 'WP Plugin Manager – Deactivate plugins per page', 'ht-slider' )
                 ),
                 array(
                     'slug'      => 'cookieray',
@@ -88,12 +88,12 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
             array(
                 'slug'      => 'woolentor-addons',
                 'location'  => 'woolentor_addons_elementor.php',
-                'name'      => esc_html__( 'WooLentor', 'ht-slider' )
+                'name'      => esc_html__( 'ShopLentor – All-in-One WooCommerce Growth & Store Enhancement Plugin', 'ht-slider' )
             ),
             array(
                 'slug'      => 'whols',
                 'location'  => 'whols.php',
-                'name'      => esc_html__( 'Whols', 'ht-slider' )
+                'name'      => esc_html__( 'Whols – Wholesale Prices and B2B Store Solution for WooCommerce', 'ht-slider' )
             ),
             array(
                 'slug'      => 'swatchly',
@@ -109,22 +109,22 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
     ) );
 
     $get_instance->add_new_tab( array(
-        'title' => esc_html__( 'Other Plugins', 'ht-slider' ),
+        'title' => esc_html__( 'Popular', 'ht-slider' ),
         'plugins' => array(
             array(
                 'slug'      => 'wp-plugin-manager',
                 'location'  => 'plugin-main.php',
-                'name'      => esc_html__( 'WP Plugin Manager', 'ht-slider' )
+                'name'      => esc_html__( 'WP Plugin Manager – Deactivate plugins per page', 'ht-slider' )
             ),
             array(
                 'slug'      => 'ht-easy-google-analytics',
                 'location'  => 'ht-easy-google-analytics.php',
-                'name'      => esc_html__( 'HT Easy GA4 ( Google Analytics 4 )', 'ht-slider' )
+                'name'      => esc_html__( 'HT Easy GA4 – Google Analytics WordPress Plugin', 'ht-slider' )
             ),
             array(
                 'slug'      => 'ht-contactform',
                 'location'  => 'contact-form-widget-elementor.php',
-                'name'      => esc_html__( 'HT Contact Form 7', 'ht-slider' )
+                'name'      => esc_html__( 'HT Contact Form – Drag & Drop Form Builder for WordPress', 'ht-slider' )
             ),
             array(
                 'slug'      => 'cookieray',
@@ -134,7 +134,7 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
             array(
                 'slug'      => 'insert-headers-and-footers-script',
                 'location'  => 'init.php',
-                'name'      => esc_html__( 'Insert Headers and Footers Code', 'ht-slider' )
+                'name'      => esc_html__( 'Insert Headers and Footers Code – HT Script', 'ht-slider' )
             ),
             array(
                 'slug'      => 'extensions-for-cf7',
@@ -144,7 +144,7 @@ if( class_exists('HtSlider\Admin\Recommended_Plugins') ){
             array(
                 'slug'      => 'courseglade-lms',
                 'location'  => 'courseglade-lms.php',
-                'name'      => esc_html__( 'ECourseGlade LMS – Online Course & eLearning Platform', 'ht-slider' )
+                'name'      => esc_html__( 'CourseGlade LMS – Online Course & eLearning Platform', 'ht-slider' )
             ),
         )
     ) );

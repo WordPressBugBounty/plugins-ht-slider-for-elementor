@@ -71,7 +71,7 @@ class Recommended_Plugins {
         $this->priority          =  !empty( $args['priority'] ) ? $args['priority'] : 100;
         $this->hook_suffix       =  !empty( $args['hook_suffix'] ) ? $args['hook_suffix'] : '';
         $this->assets_url        =  !empty( $args['assets_url'] ) ? $args['assets_url'] : plugins_url( '', __FILE__ );
-        $this->tab_list          =  !empty( $args['tab_list'] ) ? $args['assets_url'] : [];
+        $this->tab_list          =  !empty( $args['tab_list'] ) ? $args['tab_list'] : [];
 
         
         add_action( 'admin_menu', [ $this, 'admin_menu' ], $this->priority );
@@ -192,6 +192,11 @@ class Recommended_Plugins {
                     }
                     .plugin-card h3 a{
                         text-decoration: none;
+                    }
+                    .plugin-card{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
                     }
                 </style>
 
@@ -451,7 +456,7 @@ class Recommended_Plugins {
 
         check_ajax_referer('ht_slider_rp_nonce', 'nonce');
 
-        if ( ! current_user_can( 'install_plugins' ) || ! isset( $_POST['location'] ) || ! $_POST['location'] ) {
+        if ( ! current_user_can( 'install_plugins' ) || ! isset( $_POST['location'] ) || ! sanitize_text_field( wp_unslash( $_POST['location'] ) ) ) {
             wp_send_json_error(
                 array(
                     'success' => false,
@@ -460,7 +465,7 @@ class Recommended_Plugins {
             );
         }
 
-        $plugin_location = ( isset( $_POST['location'] ) ) ? sanitize_text_field( $_POST['location'] ) : '';
+        $plugin_location = ( isset( $_POST['location'] ) ) ? sanitize_text_field( wp_unslash( $_POST['location'] ) ) : '';
         $activate    = activate_plugin( $plugin_location, '', false, true );
 
         if ( is_wp_error( $activate ) ) {

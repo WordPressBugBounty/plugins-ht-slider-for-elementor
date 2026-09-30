@@ -1392,7 +1392,7 @@ class HTSlider_Elementor_Widget_Scroll_Navigation extends Widget_Base {
                         if ( !empty( $settings['navigator_content_list'] ) ) {                        
                             // Loop through each item in 'navigator_content_list'
                             foreach ( $settings['navigator_content_list'] as $navigatorcontent ) :
-                                $slide_title = !empty($navigatorcontent['slide_title']) ? $navigatorcontent['slide_title'] : strip_tags($navigatorcontent['slider_raw_content']);
+                                $slide_title = !empty($navigatorcontent['slide_title']) ? $navigatorcontent['slide_title'] : wp_strip_all_tags( isset( $navigatorcontent['slider_raw_content'] ) ? $navigatorcontent['slider_raw_content'] : '' );
                                 ?>
                                 <div class="swiper-slide elementor-repeater-item-<?php echo esc_attr( $navigatorcontent['_id'] ); ?>" data-slide-title="<?php echo esc_attr($slide_title); ?>">
                                     
