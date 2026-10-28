@@ -3,7 +3,7 @@ Contributors: hasthemes, htplugins, devitemsllc, zenaulislam, aslamhasib, madhus
 Tags: Slider, Elementor, Widgets, Post type slider, Elementor Addons
 Requires at least: 5.0
 Tested up to: 7.1
-Stable tag: 1.7.10
+Stable tag: 1.7.11
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -210,6 +210,13 @@ HT Slider allows you to design and customize banner sliders that can effectively
 
 
 == Changelog ==
+
+= Version: 1.7.11 - Date: 2026-10-28 =
+* Fixed: PHP warning and PHP 8.5 deprecated notice in the admin menu for non-admin users, such as Editors.
+* Fixed: A few minor issues.
+* Tested: Compatibility with PHP 8.x.
+* Tested: Compatibility with the latest version of WordPress.
+* Tested: Compatibility with the latest version of Elementor.
 
 = Version: 1.7.10 - Date: 2026-09-30 =
 * Fixed: PHP deprecated notice in the Scroll Navigation widget when a slide has no title or content.

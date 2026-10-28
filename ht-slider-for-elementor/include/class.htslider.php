@@ -375,6 +375,11 @@ final class HTSlider_Addons_Elementor {
 			)
 		);
 
+		// Upgrade item is absent for users without access (e.g. Editor); nothing to adjust.
+		if ( null === $position ) {
+			return;
+		}
+
         if ( isset( $submenu['htslider_page'][ $position ][4] ) ) {
 			$submenu['htslider_page'][ $position ][4] .= ' ht-slider-upgrade-pro';
 		} else {
