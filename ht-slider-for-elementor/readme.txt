@@ -2,8 +2,8 @@
 Contributors: hasthemes, htplugins, devitemsllc, zenaulislam, aslamhasib, madhusudandev
 Tags: Slider, Elementor, Widgets, Post type slider, Elementor Addons
 Requires at least: 5.0
-Tested up to: 7.1
-Stable tag: 1.7.11
+Tested up to: 7.2
+Stable tag: 1.7.12
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -210,6 +210,11 @@ HT Slider allows you to design and customize banner sliders that can effectively
 
 
 == Changelog ==
+
+= Version: 1.7.12 - Date: 2026-12-21 =
+* Fixed: Featured image in the post slider not opening the post when tapped or clicked under the content box.
+* Tested: Compatibility with the latest version of WordPress.
+* Tested: Compatibility with the latest version of Elementor.
 
 = Version: 1.7.11 - Date: 2026-10-28 =
 * Fixed: PHP warning and PHP 8.5 deprecated notice in the admin menu for non-admin users, such as Editors.

@@ -155,6 +155,14 @@
 	  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
 	}
 
+	/* Let taps on the content box reach the featured image link below it. Links inside the box stay clickable. */
+	.htslider-single-post-slide .thumb ~ .content{
+		pointer-events: none;
+	}
+	.htslider-single-post-slide .thumb ~ .content a{
+		pointer-events: auto;
+	}
+
 	/*end post slider*/
 	.htslider-single-post-slide .content .post-inner h2 {
 	  margin-top: 10px;
